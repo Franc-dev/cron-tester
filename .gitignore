@@ -1,0 +1,22 @@
+node_modules
+.next/
+.turbo/
+.vercel/
+dist/
+build/
+coverage/
+.cache/
+
+# Lockfiles (handled by pnpm-lock.yaml in repo root)
+package-lock.json
+yarn.lock
+
+# Logs & diagnostics
+*.log
+pnpm-debug.log?
+*.tsbuildinfo
+
+# OS/Junk
+.DS_Store
+Thumbs.db
+
